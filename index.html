@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>4lii Studio | عکس محصول فروشگاهی با یک دکمه</title>
+<meta name="description" content="از محصولتان عکس بگیرید و دکمهٔ ✨ را بزنید: پس‌زمینهٔ تمیز، سایهٔ نرم و نور درست، آماده برای اینستاگرام، تلگرام، دیوار و باسلام. رنگ و طرح محصول عوض نمی‌شود.">
+<meta name="theme-color" content="#5E5CE6">
+<meta property="og:title" content="4lii Studio | عکس محصول فروشگاهی با یک دکمه">
+<meta property="og:description" content="عکس محصول آماده برای فروش آنلاین، روی گوشی خودتان. بدون تبلیغ، بدون حساب.">
+<meta property="og:image" content="site/img/p01-after.jpg">
+<meta property="og:locale" content="fa_IR">
+<link rel="icon" href="site/img/icon.png">
+<link rel="preload" href="site/fonts/vazir_regular.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Vazirmatn;src:url(site/fonts/vazir_regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Vazirmatn;src:url(site/fonts/vazir_bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Vazirmatn;src:url(site/fonts/vazir_black.woff2) format("woff2");font-weight:900;font-display:swap}
+:root{
+  --accent:#5E5CE6;--accent2:#8E8CF5;--accent-soft:#EEEDFD;
+  --page:#F5F5F7;--card:#FFFFFF;--text:#1D1D1F;--sub:#6E6E73;--line:rgba(0,0,0,.08);
+  --green:#34C759;--orange:#FF9F0A;--pink:#FF375F;--blue:#0A84FF;
+  --radius:28px;--shadow:0 1px 2px rgba(0,0,0,.04),0 12px 40px rgba(29,29,31,.08);
+  --max:1160px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--page:#000;--card:#1C1C1E;--text:#F5F5F7;--sub:#A1A1A6;--line:rgba(255,255,255,.1);
+    --accent-soft:#25244A;--shadow:0 1px 2px rgba(0,0,0,.4),0 12px 40px rgba(0,0,0,.5)}
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:Vazirmatn,Tahoma,sans-serif;background:var(--page);color:var(--text);line-height:1.8;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:var(--accent);text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+section{padding:96px 0}
+.eyebrow{display:inline-block;font-size:14px;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:4px 14px;border-radius:999px}
+h1{font-size:clamp(36px,6vw,68px);font-weight:900;line-height:1.25;letter-spacing:-.5px}
+h2{font-size:clamp(28px,4.2vw,46px);font-weight:900;line-height:1.35;margin-top:14px}
+h3{font-size:20px;font-weight:700;line-height:1.5}
+.lead{font-size:clamp(17px,2vw,20px);color:var(--sub);max-width:640px}
+.center{text-align:center}.center .lead{margin-inline:auto}
+.grad{background:linear-gradient(90deg,var(--accent),#BF5AF2 60%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;gap:10px;font:700 17px Vazirmatn,sans-serif;padding:14px 26px;border-radius:16px;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-main{background:var(--accent);color:#fff;box-shadow:0 10px 30px rgba(94,92,230,.35)}
+.btn-soft{background:var(--card);color:var(--text);box-shadow:var(--shadow)}
+.btn small{font-weight:400;font-size:12px;opacity:.75;background:rgba(255,255,255,.18);padding:1px 8px;border-radius:8px}
+.btn-soft small{background:var(--accent-soft);color:var(--accent);opacity:1}
+.card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* top bar */
+header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,backdrop-filter .3s}
+header.scrolled{background:color-mix(in srgb,var(--page) 78%,transparent);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:22px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:19px;color:var(--text)}
+.brand img{width:34px;height:34px;border-radius:9px}
+.bar nav{display:flex;gap:22px;margin-inline-start:auto}
+.bar nav a{color:var(--sub);font-size:15px}
+.bar nav a:hover{color:var(--text)}
+.bar .btn{padding:8px 18px;font-size:15px;border-radius:12px}
+@media (max-width:820px){.bar nav{display:none}.bar .btn{margin-inline-start:auto}}
+
+/* hero */
+.hero{padding:140px 0 60px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-30% -10% auto -10%;height:900px;z-index:-1;
+  background:radial-gradient(40% 40% at 70% 30%,rgba(94,92,230,.28),transparent 70%),radial-gradient(35% 35% at 20% 20%,rgba(191,90,242,.20),transparent 70%),radial-gradient(30% 30% at 50% 70%,rgba(255,55,95,.12),transparent 70%)}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero p.lead{margin:22px 0 32px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.trust{display:flex;flex-wrap:wrap;gap:18px;margin-top:28px;color:var(--sub);font-size:14px}
+.trust span::before{content:"✓";color:var(--green);font-weight:900;margin-inline-end:6px}
+.stage{position:relative;display:flex;justify-content:center}
+.phone{width:290px;aspect-ratio:9/18.6;border-radius:46px;background:#111;padding:11px;box-shadow:0 40px 80px rgba(29,29,31,.25),inset 0 0 0 2px #333;position:relative}
+.phone::before{content:"";position:absolute;top:18px;left:50%;transform:translateX(-50%);width:84px;height:24px;background:#111;border-radius:20px;z-index:2}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:36px}
+.float{position:absolute;background:var(--card);border-radius:18px;box-shadow:var(--shadow);padding:10px 14px;font-size:14px;font-weight:700;display:flex;align-items:center;gap:8px;animation:bob 6s ease-in-out infinite}
+.float i{font-style:normal;font-size:20px}
+.f1{top:12%;right:-4%}.f2{top:46%;left:-8%;animation-delay:-2s}.f3{bottom:10%;right:0;animation-delay:-4s}
+@keyframes bob{50%{transform:translateY(-10px)}}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}.hero{padding-top:110px}.stage{margin-top:30px}.f2{left:0}}
+
+/* numbers strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-10px}
+.stat{padding:24px;text-align:center}
+.stat b{display:block;font-size:38px;font-weight:900;color:var(--accent);line-height:1.3}
+.stat span{color:var(--sub);font-size:15px}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* before / after */
+.ba{max-width:760px;margin:44px auto 0;position:relative;aspect-ratio:1;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);user-select:none;touch-action:pan-y;background:#fff}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ba .after{clip-path:inset(0 0 0 var(--cut,50%))}
+.ba .handle{position:absolute;top:0;bottom:0;left:var(--cut,50%);width:3px;background:#fff;transform:translateX(-50%);box-shadow:0 0 12px rgba(0,0,0,.3);pointer-events:none}
+.ba .handle::after{content:"⟷";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;background:#fff;color:var(--accent);display:grid;place-items:center;font-size:22px;font-weight:900;box-shadow:0 4px 16px rgba(0,0,0,.25)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;direction:ltr}
+.tag{position:absolute;top:16px;padding:4px 12px;border-radius:10px;font-size:13px;font-weight:700;background:rgba(0,0,0,.55);color:#fff;backdrop-filter:blur(8px)}
+.tag.b{left:16px}.tag.a{right:16px;background:rgba(94,92,230,.85)}
+.thumbs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.thumbs button{width:64px;height:64px;border-radius:16px;overflow:hidden;border:3px solid transparent;cursor:pointer;background:#fff;padding:0;transition:transform .2s,border-color .2s}
+.thumbs button:hover{transform:translateY(-3px)}
+.thumbs button[aria-pressed=true]{border-color:var(--accent)}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px;counter-reset:s}
+.step{padding:30px;position:relative}
+.step::before{counter-increment:s;content:counter(s,persian);position:absolute;top:22px;left:26px;font-size:64px;font-weight:900;color:var(--accent-soft);line-height:1}
+.step .ic{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font-size:26px;margin-bottom:18px}
+.step p{color:var(--sub);margin-top:6px}
+@media (max-width:820px){.steps{grid-template-columns:1fr}}
+
+/* the promise */
+.promise{background:linear-gradient(135deg,#5E5CE6,#7D5CF0 55%,#BF5AF2);color:#fff;border-radius:40px;padding:64px 56px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;overflow:hidden;position:relative}
+.promise .eyebrow{background:rgba(255,255,255,.18);color:#fff}
+.promise p{opacity:.9;font-size:18px;margin-top:14px}
+.promise ul{list-style:none;margin-top:22px;display:grid;gap:10px}
+.promise li::before{content:"✓";font-weight:900;margin-inline-end:10px;background:rgba(255,255,255,.2);border-radius:50%;display:inline-grid;place-items:center;width:26px;height:26px;font-size:14px}
+.promise .pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;min-width:0}
+.promise .pair figure{background:rgba(255,255,255,.12);border-radius:22px;padding:8px}
+.promise .pair img{border-radius:16px;background:#fff}
+.promise figcaption{text-align:center;font-size:14px;margin-top:6px;opacity:.9}
+@media (max-width:900px){.promise{grid-template-columns:1fr;padding:40px 24px}}
+
+/* features */
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
+.feat{padding:26px;transition:transform .25s}
+.feat:hover{transform:translateY(-4px)}
+.feat .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:22px;margin-bottom:14px}
+.feat p{color:var(--sub);font-size:15px;margin-top:4px}
+.feat .pro{font-size:11px;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:1px 8px;border-radius:6px;margin-inline-start:6px;vertical-align:middle}
+@media (max-width:1000px){.features{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.features{gap:10px}.feat{padding:18px}.feat h3{font-size:16px}.feat p{font-size:13.5px}.feat .pro{display:block;width:max-content;margin:4px 0 0}}
+
+/* split rows with a phone */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.split.flip .text{order:2}
+.split .text p{color:var(--sub);font-size:18px;margin-top:14px}
+.checks{list-style:none;margin-top:22px;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;align-items:flex-start}
+.checks li b{display:block}
+.checks li span{color:var(--sub);font-size:15px}
+.checks .dot{flex:none;width:34px;height:34px;border-radius:11px;display:grid;place-items:center;font-size:17px}
+.phones{display:flex;justify-content:center;gap:18px}
+.phones .phone{width:240px}
+.phones .phone:nth-child(2){margin-top:60px}
+@media (max-width:900px){.split{grid-template-columns:1fr}.split.flip .text{order:0}.phones .phone{width:46%}}
+
+/* where you sell */
+.places{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:30px}
+.place{display:flex;align-items:center;gap:10px;padding:12px 20px;border-radius:18px;font-weight:700}
+.place i{font-style:normal;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;color:#fff;font-size:16px}
+
+/* screens strip */
+.strip{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:40px 20px 30px;margin-top:10px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip figure{flex:none;scroll-snap-align:center;text-align:center}
+.strip .phone{width:230px}
+.strip figcaption{margin-top:14px;font-weight:700;font-size:15px}
+
+/* privacy */
+.priv{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
+.priv .card{padding:30px}
+.priv .big{font-size:40px}
+.priv p{color:var(--sub);margin-top:6px}
+@media (max-width:820px){.priv{grid-template-columns:1fr}}
+
+/* phones that work */
+.devices{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:44px}
+.devices .card{padding:32px}
+.devices .card p{color:var(--sub);margin-top:6px}
+.meter{height:10px;border-radius:6px;background:var(--line);margin-top:18px;overflow:hidden}
+.meter i{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,var(--accent),#BF5AF2)}
+@media (max-width:760px){.devices{grid-template-columns:1fr}}
+
+/* pricing */
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px;align-items:stretch}
+.price{padding:32px;display:flex;flex-direction:column}
+.price .amount{font-size:34px;font-weight:900;margin:12px 0 4px}
+.price .amount small{font-size:15px;color:var(--sub);font-weight:400}
+.price ul{list-style:none;margin:18px 0 24px;display:grid;gap:8px;flex:1}
+.price li::before{content:"✓";color:var(--green);font-weight:900;margin-inline-end:8px}
+.price li.no{color:var(--sub)}.price li.no::before{content:"–";color:var(--sub)}
+.price.best{background:linear-gradient(160deg,#5E5CE6,#8A5CF0);color:#fff;transform:scale(1.03)}
+.price.best .amount small,.price.best li.no{color:rgba(255,255,255,.75)}
+.price.best li::before{color:#fff}
+.price .ribbon{align-self:flex-start;font-size:12px;font-weight:700;background:var(--green);color:#fff;padding:2px 10px;border-radius:8px}
+.price .btn{justify-content:center}
+.price.best .btn{background:#fff;color:var(--accent)}
+@media (max-width:900px){.prices{grid-template-columns:1fr}.price.best{transform:none}}
+
+/* faq */
+.faq{max-width:820px;margin:44px auto 0;display:grid;gap:12px}
+.faq details{background:var(--card);border-radius:20px;box-shadow:var(--shadow);padding:6px 24px}
+.faq summary{cursor:pointer;list-style:none;font-weight:700;font-size:17px;padding:16px 0;display:flex;justify-content:space-between;gap:12px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:24px;color:var(--accent);line-height:1;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--sub);padding-bottom:18px}
+
+/* final call */
+.final{text-align:center;padding:80px 24px;border-radius:40px;background:radial-gradient(60% 80% at 50% 0%,rgba(94,92,230,.25),transparent 70%),var(--card);box-shadow:var(--shadow)}
+.final img{width:88px;height:88px;border-radius:22px;margin:0 auto 18px;box-shadow:0 14px 30px rgba(94,92,230,.35)}
+.final .ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:28px}
+
+footer{padding:50px 0 60px;color:var(--sub);font-size:14px}
+.foot{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:28px}
+.foot nav{display:flex;flex-wrap:wrap;gap:18px}
+.foot nav a{color:var(--sub)}
+.en{direction:ltr;text-align:left;font-family:-apple-system,"Segoe UI",Roboto,sans-serif;max-width:820px;margin:0 auto;padding:30px;line-height:1.7}
+.en h3{margin-bottom:6px}.en p{color:var(--sub)}
+
+/* appear on scroll */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:8px}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#"><img src="site/img/icon.png" alt="">4lii Studio</a>
+    <nav aria-label="بخش‌ها">
+      <a href="#samples">نمونه‌ها</a>
+      <a href="#how">چطور کار می‌کند</a>
+      <a href="#features">امکانات</a>
+      <a href="#helper">دستیار فروش</a>
+      <a href="#pricing">قیمت</a>
+      <a href="#faq">سؤال‌ها</a>
+    </nav>
+    <a class="btn btn-main" href="#get">دریافت برنامه</a>
+  </div>
+</header>
+
+<main>
+<!-- hero -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <span class="eyebrow">برای فروشنده‌های اینستاگرام، تلگرام، دیوار و باسلام</span>
+      <h1 style="margin-top:18px">عکس محصول فروشگاهی،<br><span class="grad">با یک دکمه ✨</span></h1>
+      <p class="lead">هر جا هستید از محصولتان عکس بگیرید. 4lii Studio محصول را از پس‌زمینه جدا می‌کند، روی پس‌زمینهٔ تمیز با سایهٔ نرم می‌گذارد و نور تاریک را درست می‌کند. رنگ و طرح خود محصول دست‌نخورده می‌ماند.</p>
+      <div class="ctas">
+        <a class="btn btn-main" href="#get">دریافت از کافه‌بازار <small>به‌زودی</small></a>
+        <a class="btn btn-soft" href="#get">دریافت از مایکت <small>به‌زودی</small></a>
+      </div>
+      <div class="trust"><span>بدون تبلیغ</span><span>بدون ساخت حساب</span><span>عکس‌ها از گوشی بیرون نمی‌روند</span></div>
+    </div>
+    <div class="stage reveal">
+      <div class="phone"><img src="site/img/s-reflect.jpg" alt="صفحهٔ ویرایش عکس در 4lii Studio: کاپشن روی پس‌زمینهٔ بنفش روشن با انعکاس" fetchpriority="high"></div>
+      <div class="float f1"><i>✨</i>بهترین حالت</div>
+      <div class="float f2"><i>🎨</i>۷ پس‌زمینه + رنگ شما</div>
+      <div class="float f3"><i>🔒</i>روی گوشی خودتان</div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="stats" style="margin-top:56px">
+      <div class="stat card reveal"><b>۱۰</b><span>عکس رایگان در روز</span></div>
+      <div class="stat card reveal"><b>۸</b><span>پس‌زمینه، با رنگ دلخواه</span></div>
+      <div class="stat card reveal"><b>۰</b><span>عکسی که به سرور می‌رود</span></div>
+      <div class="stat card reveal"><b>۳</b><span>اندازهٔ پست، استوری و مربع</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- before / after -->
+<section id="samples">
+  <div class="wrap center">
+    <span class="eyebrow reveal">قبل و بعد</span>
+    <h2 class="reveal">عکس کف خیابان،<br>عکس ویترین فروشگاه</h2>
+    <p class="lead reveal" style="margin-top:12px">خط وسط را بکشید. این‌ها ده عکس واقعی‌اند که با گوشی گرفته شده‌اند، هر جا و با هر نوری.</p>
+    <div class="ba reveal" id="ba" style="--cut:50%">
+      <img id="baBefore" src="site/img/p01-before.jpg" alt="عکس اصلی محصول، قبل از 4lii Studio">
+      <img id="baAfter" class="after" src="site/img/p01-after.jpg" alt="همان محصول بعد از 4lii Studio، روی پس‌زمینهٔ تمیز">
+      <span class="tag b">قبل</span><span class="tag a">بعد</span>
+      <div class="handle"></div>
+      <input type="range" min="0" max="100" value="50" aria-label="مقایسهٔ قبل و بعد">
+    </div>
+    <div class="thumbs" id="thumbs" role="group" aria-label="انتخاب محصول"></div>
+  </div>
+</section>
+
+<!-- how it works -->
+<section id="how">
+  <div class="wrap center">
+    <span class="eyebrow reveal">چطور کار می‌کند</span>
+    <h2 class="reveal">سه قدم تا عکس آمادهٔ فروش</h2>
+    <div class="steps" style="text-align:start">
+      <div class="step card reveal"><div class="ic" style="background:#EEEDFD">📸</div><h3>عکس بگیرید</h3><p>با دوربین برنامه، یا از گالری. یک عکس، یا چند عکس با هم.</p></div>
+      <div class="step card reveal"><div class="ic" style="background:#FFF1DF">✨</div><h3>دکمهٔ ستاره را بزنید</h3><p>محصول جدا می‌شود، وسط کادر می‌نشیند، سایه و فاصله می‌گیرد و نورش درست می‌شود.</p></div>
+      <div class="step card reveal"><div class="ic" style="background:#E5F8EA">📤</div><h3>بفرستید</h3><p>در گالری ذخیره کنید یا مستقیم به اینستاگرام و تلگرام بفرستید، با کپشن آماده.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- the promise -->
+<section>
+  <div class="wrap">
+    <div class="promise reveal">
+      <div>
+        <span class="eyebrow">قول 4lii</span>
+        <h2>محصول شما همان‌طور می‌ماند که هست</h2>
+        <p>خیلی از برنامه‌ها با هوش مصنوعی عکس را «قشنگ‌تر» می‌کنند و رنگ و طرح جنس عوض می‌شود. بعد مشتری چیز دیگری تحویل می‌گیرد. 4lii Studio خود پیکسل‌های محصول را نگه می‌دارد.</p>
+        <ul>
+          <li>رنگ، شکل و چاپ محصول عوض نمی‌شود</li>
+          <li>فقط پس‌زمینه، سایه و فاصله اضافه می‌شود</li>
+          <li>نور تاریک یکسان روشن می‌شود و رنگ تغییر نمی‌کند</li>
+        </ul>
+      </div>
+      <div class="pair">
+        <figure><img src="site/img/p05-before.jpg" alt="محصول در عکس اصلی" loading="lazy"><figcaption>عکس شما</figcaption></figure>
+        <figure><img src="site/img/p05-after.jpg" alt="همان محصول با همان رنگ، روی پس‌زمینهٔ تمیز" loading="lazy"><figcaption>بعد از 4lii</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- features -->
+<section id="features">
+  <div class="wrap center">
+    <span class="eyebrow reveal">امکانات</span>
+    <h2 class="reveal">هر چیزی که یک عکس فروشگاهی لازم دارد</h2>
+    <div class="features" style="text-align:start">
+      <div class="feat card reveal"><div class="ic" style="background:#EEEDFD">✂️</div><h3>جدا کردن دقیق</h3><p>لبه‌های تمیز، حتی برای پارچه، مو و جزئیات ریز. با قلم لبه هم دستی درستش کنید.</p></div>
+      <div class="feat card reveal"><div class="ic" style="background:#FFE8EC">🎨</div><h3>پس‌زمینهٔ رنگی<span class="pro">اشتراک</span></h3><p>سفید، صورتی، آسمانی، سبز و رنگ‌های دیگر. یا هر رنگی که خودتان بخواهید.</p></div>
+      <div class="feat card reveal"><div class="ic" style="background:#E5F1FF">🪞</div><h3>سایه و انعکاس</h3><p>سایهٔ نرم زیر محصول یا انعکاس براق، مثل عکس‌های فروشگاه‌های بزرگ.</p></div>
+      <div class="feat card reveal"><div class="ic" style="background:#FFF6DB">💡</div><h3>درست کردن نور</h3><p>عکس‌های تاریک روشن می‌شوند. رنگ‌ها با هم و یکسان روشن می‌شوند و رنگ جنس عوض نمی‌شود.</p></div>
+      <div class="feat card reveal"><div class="ic" style="background:#E5F8EA">🏷️</div><h3>برچسب قیمت و تخفیف<span class="pro">اشتراک</span></h3><p>قیمت با تومان، قیمت قبلی خط‌خورده و درصد تخفیف، خودکار.</p></div>
+      <div class="feat card reveal"><div class="ic" style="background:#F3E8FF">🖼️</div><h3>لوگوی فروشگاه<span class="pro">اشتراک</span></h3><p>لوگو یا نام فروشگاه گوشهٔ هر عکس، تا عکستان جای دیگر بی‌نام نچرخد.</p></div>
+      <div class="feat card reveal"><div class="ic" style="background:#E5F1FF">📱</div><h3>استوری آماده<span class="pro">اشتراک</span></h3><p>عکس ۹ در ۱۶ با نام و قیمت محصول، آماده برای استوری.</p></div>
+      <div class="feat card reveal"><div class="ic" style="background:#E5F8EA">🧩</div><h3>کلاژ<span class="pro">اشتراک</span></h3><p>۲ تا ۴ محصول در یک عکس، روی یک پس‌زمینه، برای معرفی مجموعه.</p></div>
+      <div class="feat card reveal"><div class="ic" style="background:#FFF1DF">📚</div><h3>چند عکس با هم<span class="pro">اشتراک</span></h3><p>ده عکس را با هم بدهید و همه با یک سبک آماده شوند.</p></div>
+      <div class="feat card reveal"><div class="ic" style="background:#EEEDFD">✍️</div><h3>کپشن‌نویس<span class="pro">اشتراک</span></h3><p>کپشن فروش با برنامهٔ هوش مصنوعی خودتان، با نام، قیمت و هشتگ.</p></div>
+      <div class="feat card reveal"><div class="ic" style="background:#FFE8EC">🔄</div><h3>چرخاندن و صاف کردن</h3><p>عکس کج را صاف کنید. هر عکس را بعداً دوباره باز و ویرایش کنید.</p></div>
+      <div class="feat card reveal"><div class="ic" style="background:#F2F2F7">🌙</div><h3>حالت تاریک و دو زبان</h3><p>فارسی و انگلیسی، روشن و تاریک، با طراحی تمیز و ساده.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- made for where you sell -->
+<section>
+  <div class="wrap">
+    <div class="split">
+      <div class="text reveal">
+        <span class="eyebrow">پیش از انتشار ببینید</span>
+        <h2>ساخته‌شده برای جایی که می‌فروشید</h2>
+        <p>قبل از فرستادن، ببینید پست شما در اینستاگرام، تلگرام و آگهی چطور دیده می‌شود. صفحهٔ فروشگاه را هم ببینید تا عکس‌ها کنار هم یک‌دست باشند.</p>
+        <ul class="checks">
+          <li><span class="dot" style="background:#FFE8EC">📷</span><div><b>پیش‌نمایش پست</b><span>همان شکلی که مشتری در صفحه‌اش می‌بیند</span></div></li>
+          <li><span class="dot" style="background:#FFF1DF">▦</span><div><b>صفحهٔ فروشگاه</b><span>عکس‌های شما در یک شبکهٔ سه‌تایی، کنار هم</span></div></li>
+          <li><span class="dot" style="background:#EEEDFD">⭐</span><div><b>سبک فروشگاه من</b><span>یک بار انتخاب کنید، همهٔ عکس‌ها یک‌شکل می‌شوند</span></div></li>
+        </ul>
+      </div>
+      <div class="phones reveal">
+        <div class="phone"><img src="site/img/s-insta.jpg" alt="پیش‌نمایش پست اینستاگرام" loading="lazy"></div>
+        <div class="phone"><img src="site/img/s-shop.jpg" alt="صفحهٔ فروشگاه با عکس‌های یک‌دست" loading="lazy"></div>
+      </div>
+    </div>
+    <div class="places">
+      <div class="place card"><i style="background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF)">◎</i>اینستاگرام</div>
+      <div class="place card"><i style="background:#2AABEE">➤</i>تلگرام</div>
+      <div class="place card"><i style="background:#A62626">د</i>دیوار</div>
+      <div class="place card"><i style="background:#F47B20">ب</i>باسلام</div>
+      <div class="place card"><i style="background:#34C759">✓</i>هر جای دیگر</div>
+    </div>
+  </div>
+</section>
+
+<!-- AI sales helper -->
+<section id="helper">
+  <div class="wrap">
+    <div class="split flip">
+      <div class="text reveal">
+        <span class="eyebrow">تازه</span>
+        <h2>دستیار فروش هوشمند</h2>
+        <p>یک بار اطلاعات فروشگاه را بنویسید: ارسال، پرداخت، مرجوعی و راه تماس. دستیار با همین اطلاعات پیام آماده می‌سازد و به برنامهٔ هوش مصنوعی خودتان، مثل ChatGPT یا Claude، می‌دهد.</p>
+        <ul class="checks">
+          <li><span class="dot" style="background:#E5F1FF">💬</span><div><b>جواب دایرکت مشتری</b><span>پیام مشتری را بچسبانید و جواب مؤدب و درست بگیرید، خودمانی یا رسمی</span></div></li>
+          <li><span class="dot" style="background:#E5F8EA">📈</span><div><b>برنامهٔ رشد فروشگاه</b><span>برنامهٔ چهار هفته‌ای پست، تخفیف و جذب مشتری</span></div></li>
+          <li><span class="dot" style="background:#FFE8EC">🔍</span><div><b>پیدا کردن محصول مشابه</b><span>با عکس محصول: اسمش، جای خرید عمده و کالاهای مکمل</span></div></li>
+        </ul>
+      </div>
+      <div class="phones reveal">
+        <div class="phone"><img src="site/img/s-helper.jpg" alt="صفحهٔ دستیار فروش" loading="lazy"></div>
+        <div class="phone"><img src="site/img/s-caption.jpg" alt="کپشن‌نویس" loading="lazy"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- screens -->
+<section style="padding-bottom:40px">
+  <div class="wrap center">
+    <span class="eyebrow reveal">نگاهی به برنامه</span>
+    <h2 class="reveal">ساده مثل آیفون، فارسی از اول</h2>
+  </div>
+  <div class="strip" id="strip">
+    <figure><div class="phone"><img src="site/img/s-home.jpg" alt="" loading="lazy"></div><figcaption>صفحهٔ اصلی</figcaption></figure>
+    <figure><div class="phone"><img src="site/img/s-edit.jpg" alt="" loading="lazy"></div><figcaption>قبل و بعد</figcaption></figure>
+    <figure><div class="phone"><img src="site/img/s-rose.jpg" alt="" loading="lazy"></div><figcaption>پس‌زمینهٔ رنگی</figcaption></figure>
+    <figure><div class="phone"><img src="site/img/s-colour.jpg" alt="" loading="lazy"></div><figcaption>رنگ دلخواه</figcaption></figure>
+    <figure><div class="phone"><img src="site/img/s-price.jpg" alt="" loading="lazy"></div><figcaption>قیمت و تخفیف</figcaption></figure>
+    <figure><div class="phone"><img src="site/img/s-brush.jpg" alt="" loading="lazy"></div><figcaption>قلم لبه</figcaption></figure>
+    <figure><div class="phone"><img src="site/img/s-collage.jpg" alt="" loading="lazy"></div><figcaption>کلاژ</figcaption></figure>
+    <figure><div class="phone"><img src="site/img/s-story.jpg" alt="" loading="lazy"></div><figcaption>استوری آماده</figcaption></figure>
+    <figure><div class="phone"><img src="site/img/s-home-dark.jpg" alt="" loading="lazy"></div><figcaption>حالت تاریک</figcaption></figure>
+    <figure><div class="phone"><img src="site/img/s-settings.jpg" alt="" loading="lazy"></div><figcaption>تنظیمات</figcaption></figure>
+  </div>
+</section>
+
+<!-- privacy -->
+<section id="privacy">
+  <div class="wrap center">
+    <span class="eyebrow reveal">حریم خصوصی</span>
+    <h2 class="reveal">عکس‌های شما مال خودتان است</h2>
+    <div class="priv" style="text-align:start">
+      <div class="card reveal"><div class="big">📵</div><h3>بدون سرور</h3><p>جدا کردن محصول روی خود گوشی انجام می‌شود. هیچ عکسی جایی آپلود نمی‌شود.</p></div>
+      <div class="card reveal"><div class="big">👤</div><h3>بدون ساخت حساب</h3><p>نه ایمیل، نه شماره. اشتراک روی حساب کافه‌بازار یا مایکت خودتان می‌ماند.</p></div>
+      <div class="card reveal"><div class="big">🚫</div><h3>بدون تبلیغ</h3><p>هیچ تبلیغی نمی‌بینید و رفتار شما جایی فروخته نمی‌شود.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- phones it runs on -->
+<section style="padding-top:20px">
+  <div class="wrap center">
+    <span class="eyebrow reveal">روی گوشی شما</span>
+    <h2 class="reveal">روی گوشی‌های ساده هم کار می‌کند</h2>
+    <p class="lead reveal" style="margin-top:12px">برنامه خودش اندازهٔ حافظهٔ گوشی را می‌سنجد و مغز عکس مناسب را انتخاب می‌کند. بعد از یک بار آماده شدن، بدون اینترنت کار می‌کند.</p>
+    <div class="devices" style="text-align:start">
+      <div class="card reveal"><h3>گوشی‌های قوی‌تر</h3><p>حافظهٔ ۶ گیگ یا بیشتر: مغز دقیق عکس یک بار دانلود می‌شود (۱۸۵ مگابایت، بهتر است با وای‌فای) و لبه‌ها خیلی تمیز درمی‌آیند.</p><div class="meter"><i style="width:96%"></i></div></div>
+      <div class="card reveal"><h3>گوشی‌های ساده‌تر</h3><p>کمتر از ۵ گیگ: مغز سبک همراه خود برنامه است. بدون دانلود، فوری آماده است.</p><div class="meter"><i style="width:78%"></i></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- pricing -->
+<section id="pricing">
+  <div class="wrap center">
+    <span class="eyebrow reveal">قیمت</span>
+    <h2 class="reveal">رایگان شروع کنید</h2>
+    <p class="lead reveal" style="margin-top:12px">هر روز ۱۰ عکس رایگان. برای فروش جدی‌تر، اشتراک همهٔ امکانات را بدون محدودیت باز می‌کند. پرداخت فقط از طریق کافه‌بازار یا مایکت انجام می‌شود.</p>
+    <div class="prices" style="text-align:start">
+      <div class="price card reveal">
+        <h3>رایگان</h3>
+        <div class="amount">رایگان <small>برای همیشه</small></div>
+        <ul><li>۱۰ عکس در روز</li><li>پس‌زمینهٔ سفید</li><li>سایه، نور و جدا کردن دقیق</li><li>قلم لبه و چرخاندن</li><li class="no">پس‌زمینهٔ رنگی و ابزارهای فروش</li></ul>
+        <a class="btn btn-soft" href="#get">شروع رایگان</a>
+      </div>
+      <div class="price card best reveal">
+        <span class="ribbon">به‌صرفه‌تر</span>
+        <h3 style="margin-top:8px">اشتراک سالانه</h3>
+        <div class="amount">به‌زودی <small>قیمت هنگام انتشار</small></div>
+        <ul><li>عکس بدون محدودیت</li><li>همهٔ پس‌زمینه‌ها و رنگ دلخواه</li><li>قیمت، تخفیف، لوگو، استوری و کلاژ</li><li>کپشن‌نویس و دستیار فروش</li><li>چند عکس با هم، اندازهٔ کامل</li></ul>
+        <a class="btn" href="#get">به‌زودی</a>
+      </div>
+      <div class="price card reveal">
+        <h3>اشتراک ماهانه</h3>
+        <div class="amount">به‌زودی <small>قیمت هنگام انتشار</small></div>
+        <ul><li>همهٔ امکانات اشتراک</li><li>هر وقت خواستید لغو کنید</li><li>روی همهٔ گوشی‌هایتان با همان حساب</li></ul>
+        <a class="btn btn-soft" href="#get">به‌زودی</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- faq -->
+<section id="faq">
+  <div class="wrap center">
+    <span class="eyebrow reveal">سؤال‌ها</span>
+    <h2 class="reveal">سؤال‌های رایج</h2>
+    <div class="faq" style="text-align:start">
+      <details class="reveal"><summary>رنگ محصولم عوض نمی‌شود؟</summary><p>نه. 4lii Studio خود پیکسل‌های محصول را کپی می‌کند و فقط پس‌زمینه، سایه و فاصله اضافه می‌کند. اگر عکس تاریک باشد، هر سه رنگ قرمز و سبز و آبی به یک اندازه روشن می‌شوند. برای همین رنگ جنس همان می‌ماند.</p></details>
+      <details class="reveal"><summary>اینترنت لازم دارد؟</summary><p>روی گوشی‌های ۶ گیگ و بالاتر، مغز دقیق عکس یک بار دانلود می‌شود. بعد از آن بدون اینترنت کار می‌کند. روی گوشی‌های ساده‌تر از همان اول بدون اینترنت کار می‌کند. ارسال به اینستاگرام و کپشن‌نویس هم اینترنت خودشان را لازم دارند.</p></details>
+      <details class="reveal"><summary>عکس‌هایم جایی فرستاده می‌شود؟</summary><p>نه. همه چیز روی گوشی خودتان انجام می‌شود. برنامه سرور ندارد. کپشن‌نویس و دستیار فروش فقط وقتی شما برنامهٔ هوش مصنوعی‌تان را انتخاب کنید، متن را به آن می‌دهند.</p></details>
+      <details class="reveal"><summary>اگر گوشی‌ام را عوض کنم، اشتراکم چه می‌شود؟</summary><p>اشتراک روی حساب کافه‌بازار یا مایکت شما ثبت می‌شود. در گوشی تازه با همان حساب وارد شوید و در «حساب من» دکمهٔ «قبلاً خریده‌ام» را بزنید. نام فروشگاه، لوگو، سبک و عکس‌های اخیر را هم با «فایل پشتیبان» به گوشی تازه ببرید.</p></details>
+      <details class="reveal"><summary>روی آیفون هم هست؟</summary><p>فعلاً فقط اندروید. نسخهٔ آیفون بعد از انتشار اندروید ساخته می‌شود.</p></details>
+      <details class="reveal"><summary>برای چه محصول‌هایی خوب است؟</summary><p>لباس، کفش، کیف، کلاه، لوازم آرایشی، اکسسوری، دست‌ساز و هر جنسی که بشود از آن عکس گرفت. برای بهترین نتیجه، محصول کامل در کادر باشد و نور خیلی کم نباشد.</p></details>
+      <details class="reveal"><summary>چطور نظر یا مشکلم را بگویم؟</summary><p>در برنامه، تنظیمات و بعد «نظر بدهید». پیام مستقیم در تلگرام به سازنده می‌رسد.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- final call -->
+<section id="get">
+  <div class="wrap">
+    <div class="final reveal">
+      <img src="site/img/icon.png" alt="نشان 4lii Studio">
+      <h2>عکس بعدی محصولتان را با 4lii بگیرید</h2>
+      <p class="lead" style="margin:12px auto 0">به‌زودی در کافه‌بازار و مایکت. برای خبر انتشار، در تلگرام پیام بدهید.</p>
+      <div class="ctas">
+        <a class="btn btn-main" href="#get">کافه‌بازار <small>به‌زودی</small></a>
+        <a class="btn btn-soft" href="#get">مایکت <small>به‌زودی</small></a>
+        <a class="btn btn-soft" href="https://t.me/aliihjt">پیام در تلگرام</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- English -->
+<section style="padding-top:20px">
+  <div class="en card reveal" lang="en">
+    <h3>4lii Studio, in English</h3>
+    <p>A product-photo app for online sellers in Iran. Take a photo anywhere and tap ✨: the product is lifted off the background and placed on a clean backdrop with space and a soft shadow, and dark light is fixed. The product's real colour, shape and print never change. Everything runs on the phone: no server, no account, no ads. Free: 10 photos a day. The plan opens every backdrop, price and sale labels, logo, stories, collages, the caption writer and the AI sales helper. Coming soon to Cafe Bazaar and Myket.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div><b style="color:var(--text)">4lii Studio</b><br>ساخته‌شده در ایران، برای فروشنده‌های ایرانی.</div>
+    <nav aria-label="پیوندها">
+      <a href="#privacy">حریم خصوصی</a>
+      <a href="https://t.me/aliihjt">تلگرام</a>
+      <a href="https://github.com/aliihjt/What-is-4lii-studio/tree/main/model">مدل جدا کردن پس‌زمینه</a>
+      <a href="#top">بالا ↑</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+// top bar turns frosted after the first scroll
+const head=document.getElementById('top');
+addEventListener('scroll',()=>head.classList.toggle('scrolled',scrollY>10),{passive:true});
+
+// before / after slider and the ten products
+const ba=document.getElementById('ba'),range=ba.querySelector('input');
+const set=v=>ba.style.setProperty('--cut',v+'%');
+range.addEventListener('input',()=>set(range.value));
+const thumbs=document.getElementById('thumbs');
+const fa=n=>n.toLocaleString('fa-IR');
+for(let k=1;k<=10;k++){
+  const id=String(k).padStart(2,'0'),b=document.createElement('button');
+  b.setAttribute('aria-label','محصول '+fa(k));b.setAttribute('aria-pressed',k===1);
+  b.innerHTML='<img loading="lazy" alt="" src="site/img/p'+id+'-after.jpg">';
+  b.onclick=()=>{
+    document.getElementById('baBefore').src='site/img/p'+id+'-before.jpg';
+    document.getElementById('baAfter').src='site/img/p'+id+'-after.jpg';
+    thumbs.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+    range.value=50;set(50);
+  };
+  thumbs.appendChild(b);
+}
+// a gentle hint that the line moves
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  let t=0;const hint=setInterval(()=>{t+=.05;const v=50+Math.sin(t)*18;set(v);range.value=v;if(t>Math.PI*2){clearInterval(hint);set(50);range.value=50}},30);
+  range.addEventListener('pointerdown',()=>clearInterval(hint),{once:true});
+}
+
+// sections appear as you scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
